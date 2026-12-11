@@ -1,0 +1,6 @@
+/analise-vendas-sql/*.sql
+/analise-vendas-sql/*.py
+/analise-vendas-sql/README.md
+/analise-vendas-sql/painel/final.py
+__pycache__/
+*.log

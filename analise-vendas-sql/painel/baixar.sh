@@ -1,0 +1,5 @@
+set -eu
+mkdir -p fontes
+for id in 0000320193 0000789019 0000320187 0000002488 0000021344 0000050863 0000051143 0000796343 0000804328 0000858877 0001045810 0001065280 0001108524 0001318605 0001326801 0001652044; do
+ curl -fsSL -A 'Paulo Carvalho portfolio research' "https://data.sec.gov/api/xbrl/companyfacts/CIK$id.json" -o "fontes/$id.json"
+done
